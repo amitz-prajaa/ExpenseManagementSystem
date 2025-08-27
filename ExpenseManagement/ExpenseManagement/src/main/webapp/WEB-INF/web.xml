@@ -1,0 +1,75 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+  <display-name>ExpenseManagement App</display-name>
+<!-- This is for Registration  -->
+  <servlet>
+    <servlet-name>RegisterServlet</servlet-name>
+    <servlet-class>com.amit.servlet.RegisterServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>RegisterServlet</servlet-name>
+    <url-pattern>/signup</url-pattern>
+  </servlet-mapping>
+  
+  <!-- This is for Login  -->
+  <servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>com.amit.servlet.LoginServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/signin</url-pattern>
+  </servlet-mapping>
+  
+  <!-- This is for Logout  -->
+  <servlet>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>com.amit.servlet.LogoutServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/logout</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+   <!-- This is for Add Expense -->
+  <servlet>
+    <servlet-name>SaveExpenseServlet</servlet-name>
+    <servlet-class>com.amit.servlet.SaveExpenseServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>SaveExpenseServlet</servlet-name>
+    <url-pattern>/add_expense</url-pattern>
+  </servlet-mapping>
+  
+     <!-- This is for Update Expense -->
+  <servlet>
+    <servlet-name>UpdateExpenseServlet</servlet-name>
+    <servlet-class>com.amit.servlet.UpdateExpenseServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>UpdateExpenseServlet</servlet-name>
+    <url-pattern>/edit_expense</url-pattern>
+  </servlet-mapping>
+  
+      <!-- This is for Delete Expense -->
+  <servlet>
+    <servlet-name>DeleteExpenseServlet</servlet-name>
+    <servlet-class>com.amit.servlet.DeleteExpenseServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>DeleteExpenseServlet</servlet-name>
+    <url-pattern>/deleteExpense</url-pattern>
+  </servlet-mapping>
+
+</web-app>
